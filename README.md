@@ -1,6 +1,6 @@
 # Helpdesk REST API
 
-A REST API for IT Helpdesk management built with Go and Echo v5, following Clean Architecture (Handler → Service → Repository). Designed for internal employee needs, this project might seem over-engineered for a helpdesk system — and it is. This was done intentionally to explore and master scalable software architecture.
+A REST API for IT Helpdesk management built with Go and Echo v5, following layered architecture inspired by Clean Architecture. Designed for internal employee needs, this project might seem over-engineered for a helpdesk system — and it is. This was done intentionally to explore and master scalable software architecture.
 
 **ERD:** [View on Eraser](https://app.eraser.io/workspace/MCKUzCCls92JCU5rpuew?origin=share)
 **API:** [View on Postman](https://ranstack.postman.co/workspace/Personal~a161c18a-46cb-43a7-9866-eca9e1d1d19d/collection/10256898-3098bfb3-d3fd-4e97-8939-23523608d0ea?action=share&source=copy-link&creator=10256898)
