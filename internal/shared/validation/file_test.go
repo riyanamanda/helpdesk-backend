@@ -30,6 +30,26 @@ func TestValidateImage(t *testing.T) {
 			header:  newFileHeader(maxSize+1, "image/png"),
 			wantErr: "file is too large",
 		},
+		{
+			name:    "pdf is rejected",
+			header:  newFileHeader(100, "application/pdf"),
+			wantErr: "invalid image format",
+		},
+		{
+			name:    "no content type is rejected",
+			header:  newFileHeader(100, ""),
+			wantErr: "invalid image format",
+		},
+		{
+			name:    "size equal to max is allowed",
+			header:  newFileHeader(maxSize, "image/png"),
+			wantErr: "",
+		},
+		{
+			name:    "small jpeg is allowed",
+			header:  newFileHeader(100, "image/jpeg"),
+			wantErr: "",
+		},
 	}
 
 	for _, tt := range tests {
